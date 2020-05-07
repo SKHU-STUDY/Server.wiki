@@ -10,13 +10,14 @@
 - [x] [logout ](https://github.com/SKHU-STUDY/Server/wiki/Logout)
 
 
+---
 ### Category
 
 - [x] [getCategory](https://github.com/SKHU-STUDY/Server/wiki/Get-Category)
 
 
 
-
+---
 ### Email
 
 - [x] [emailSend](https://github.com/SKHU-STUDY/Server/wiki/emailSend)
