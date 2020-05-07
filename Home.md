@@ -16,6 +16,7 @@
 
 
 
-[Email](API.md/#Email)
+
+### Email
 
 - [x] [emailSend](https://github.com/SKHU-STUDY/Server/wiki/emailSend)
