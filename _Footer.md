@@ -1,0 +1,21 @@
+## API Instructions
+
+### User
+
+- [x] [register](https://github.com/SKHU-STUDY/Server/wiki/Register)
+- [x] [login](https://github.com/SKHU-STUDY/Server/wiki/Login)
+- [x] [change password](https://github.com/SKHU-STUDY/Server/wiki/change-Password)
+- [x] [get user info ](https://github.com/SKHU-STUDY/Server/wiki/Get-User-Info)
+- [x] [modify user info ](https://github.com/SKHU-STUDY/Server/wiki/Modify-User-Info)
+- [x] [logout ](https://github.com/SKHU-STUDY/Server/wiki/Logout)
+
+
+### Category
+
+- [x] [getCategory](https://github.com/SKHU-STUDY/Server/wiki/Get-Category)
+
+
+
+[Email](API.md/#Email)
+
+- [x] [emailSend](https://github.com/SKHU-STUDY/Server/wiki/emailSend)
