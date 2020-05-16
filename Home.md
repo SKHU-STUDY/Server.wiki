@@ -8,23 +8,14 @@
 - [x] [get user info ](https://github.com/SKHU-STUDY/Server/wiki/Get-User-Info)
 - [x] [modify user info ](https://github.com/SKHU-STUDY/Server/wiki/Modify-User-Info)
 - [x] [logout ](https://github.com/SKHU-STUDY/Server/wiki/Logout)
-
-
-
-
-
-
-
 ### Category
 
 - [x] [getCategory](https://github.com/SKHU-STUDY/Server/wiki/Get-Category)
 
-
-
-
-
-
-
 ### Email
 
 - [x] [emailSend](https://github.com/SKHU-STUDY/Server/wiki/emailSend)
+
+### Study
+
+- [x] [create](https://github.com/SKHU-STUDY/Server/wiki/스터디-만들기)
