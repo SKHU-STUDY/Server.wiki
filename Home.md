@@ -20,3 +20,4 @@
 
 - [x] [create](https://github.com/SKHU-STUDY/Server/wiki/스터디-만들기)
 - [x] [getstudy](https://github.com/SKHU-STUDY/Server/wiki/스터디-목록-받아오기)
+- [x] [getcategory](https://github.com/SKHU-STUDY/Server/wiki/카테고리-별-스터디-목록)
