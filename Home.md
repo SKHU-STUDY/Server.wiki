@@ -24,8 +24,6 @@
 - [x] [getstudyinfo](https://github.com/SKHU-STUDY/Server/wiki/스터디-정보)
 - [x] [updatechief](https://github.com/SKHU-STUDY/Server/wiki/updatechief)
 - [x] [updatestudy](https://github.com/SKHU-STUDY/Server/wiki/updatestudy)
-- [x] [updatechief](https://github.com/SKHU-STUDY/Server/wiki/updatechief)
-- [x] [updatechief](https://github.com/SKHU-STUDY/Server/wiki/updatechief)
 
 ### Chapter
 
