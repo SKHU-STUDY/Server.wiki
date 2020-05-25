@@ -25,3 +25,20 @@ POST users/login
     }
 }
 ```
+> Status : 200
+> 아이디(이메일)이 다를 시
+```json
+{
+    "status": 421,
+    "message": "사용자가 없습니다."
+}
+```
+
+> Status : 200
+> 비밀번호가 다를 시
+```json
+{
+    "status": 422,
+    "message": "비밀번호가 올바르지 않습니다."
+}
+```
