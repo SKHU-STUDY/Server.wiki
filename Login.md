@@ -1,7 +1,7 @@
 > Content-type : application/json
 
 ```http
-POST users/login
+POST /users/login
 ```
 
 ### Request
