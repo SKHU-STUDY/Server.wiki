@@ -26,7 +26,7 @@ POST users/login
 }
 ```
 > Status : 200
-> 아이디(이메일)이 다를 시
+/ 아이디(이메일)이 다를 시
 ```json
 {
     "status": 421,
@@ -35,7 +35,7 @@ POST users/login
 ```
 
 > Status : 200
-> 비밀번호가 다를 시
+/ 비밀번호가 다를 시
 ```json
 {
     "status": 422,
