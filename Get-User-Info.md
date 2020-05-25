@@ -4,17 +4,15 @@
 GET /users/getUserInfo
 ```
 
-### Request
+### Param
 
-```json
-{
-	"token":"WuVNeuz3vbhzx1xJlXTEYE9MCZM6OfGeVC_p_SpJYEA",
-}
-```
+|token|9xIJSIxbTCWRx-vThrthxITXJMdwlzOj2s1eIYZgGkU|
+|----|----|
+
 
 ### Response
 
-> Success : 200
+> Status : 200
 
 ```json
 {
@@ -35,4 +33,14 @@ GET /users/getUserInfo
             "Vapor"
         ]
     }
-}```
+}
+```
+
+> Status : 200
+
+```json
+{
+    "status": 400,
+    "message": "사용자 정보가 없습니다"
+}
+```
