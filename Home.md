@@ -22,4 +22,5 @@
 - [x] [getstudy](https://github.com/SKHU-STUDY/Server/wiki/스터디-목록-받아오기)
 - [x] [getcategory](https://github.com/SKHU-STUDY/Server/wiki/카테고리-별-스터디-목록)
 - [x] [getstudyinfo](https://github.com/SKHU-STUDY/Server/wiki/스터디-정보)
+- [x] [updatechief](https://github.com/SKHU-STUDY/Server/wiki/updatechief)
 
