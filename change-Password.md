@@ -8,9 +8,9 @@ POST /users/changePassword
 
 ```json
 {
-	"email":"123123@gmail.com",
-	"password":"123123",
-        "newPassword":"123123123"
+    "email": "oh.junhyeon95@gmail.com",
+    "password": "password",
+    "newPassword":"newpassword"
 }
 ```
 
@@ -24,3 +24,23 @@ POST /users/changePassword
     "message": "성공！"
 }
 ```
+> Success : 200
+
+```
+{
+    "status": 421,
+    "message": "사용자가 없습니다."
+}
+```
+
+
+> Success : 200
+
+```
+{
+    "status": 422,
+    "message": "비밀번호가 올바르지 않습니다."
+}
+```
+
+
