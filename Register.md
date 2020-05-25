@@ -5,10 +5,15 @@
 POST /users/register
 ```
 
+### Reference
+> 이메일 길이 : 6 ~ 50 자
+<br> 비밀번호 길이 : 6 ~ 18 자
+<br>
+
 ### Request
 ```json
 {
-    "email": "oh.junhyeon95@gmail.com",
+    "email": "oh.junhyeon95@gmail.com", 
     "password": "password"
 }
 ```
@@ -26,7 +31,7 @@ POST /users/register
 }
 ```
 > Status : 200
-> 계정길이 초과시
+: 계정길이 초과시
 ```json
 {
     "status": 400,
@@ -34,7 +39,7 @@ POST /users/register
 }
 ```
 > Status : 200
-> 계정 길이가 짧을 시
+: 계정 길이가 짧을 시
 ```json
 {
     "status": 400,
@@ -42,7 +47,7 @@ POST /users/register
 }
 ```
 > Status : 200
-> 비밀번호 길이 초과시
+: 비밀번호 길이 초과시
 ```json
 {
     "status": 400,
@@ -50,7 +55,7 @@ POST /users/register
 }
 ```
 > Status : 200
-> 비밀번호 길이가 짧을시
+: 비밀번호 길이가 짧을시
 ```json
 {
     "status": 400,
