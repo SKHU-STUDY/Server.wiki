@@ -12,8 +12,7 @@ GET /users/getUserInfo
 
 ### Response
 
-> Status : 200
-
+> Status : 200 - 사용자 정보를 안넣었을 시
 ```json
 {
     "status": 200,
