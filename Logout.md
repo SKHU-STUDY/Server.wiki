@@ -20,3 +20,12 @@ POST /users/exit
     "message": "성공"
 }
 ~~~
+
+> Success : 200
+
+~~~json
+{
+    "status": 411,
+    "message": "Token 토큰이 효력을 잃었습니다."
+}
+~~~
