@@ -23,4 +23,12 @@
 - [x] [getcategory](https://github.com/SKHU-STUDY/Server/wiki/카테고리-별-스터디-목록)
 - [x] [getstudyinfo](https://github.com/SKHU-STUDY/Server/wiki/스터디-정보)
 - [x] [updatechief](https://github.com/SKHU-STUDY/Server/wiki/updatechief)
+- [x] [updatestudy](https://github.com/SKHU-STUDY/Server/wiki/updatestudy)
+- [x] [updatechief](https://github.com/SKHU-STUDY/Server/wiki/updatechief)
+- [x] [updatechief](https://github.com/SKHU-STUDY/Server/wiki/updatechief)
 
+### Chapter
+
+- [x] [create](https://github.com/SKHU-STUDY/Server/wiki/챕터-생성)
+- [x] [chapterlist](https://github.com/SKHU-STUDY/Server/wiki/챕터-리스트-받기)
+- [x] [getchapter](https://github.com/SKHU-STUDY/Server/wiki/챕터-받아오기)
