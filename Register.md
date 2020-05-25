@@ -8,8 +8,8 @@ POST /users/register
 ### Request
 ```json
 {
-	"email":"123123@gmail.com",
-	"password":"123123",
+    "email": "oh.junhyeon95@gmail.com",
+    "password": "password"
 }
 ```
 
@@ -20,8 +20,8 @@ POST /users/register
     "status": 200,
     "message": "성공",
     "data": {
-        "accessToken": "RsIhKMF-MHmdUeGBNTZOKmcu0j1g8CdynGh-NyPaAqs",
-        "userID": "AF70896A-E522-4E95-A504-3F8A13035C2F"
+        "accessToken": "81SA1hNwiOfPe-w_rkiWgej8Fp84rYiT1iqHUqVarv8",
+        "userID": "885433F2-3A51-4E1B-ADE1-F5E313BA1DDD"
     }
 }
 ```
