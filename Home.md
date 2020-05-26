@@ -2,32 +2,33 @@
 
 ### User
 
-- [x] [register](https://github.com/SKHU-STUDY/Server/wiki/Register)
-- [x] [login](https://github.com/SKHU-STUDY/Server/wiki/Login)
-- [x] [change password](https://github.com/SKHU-STUDY/Server/wiki/change-Password)
-- [x] [get user info ](https://github.com/SKHU-STUDY/Server/wiki/Get-User-Info)
-- [x] [modify user info ](https://github.com/SKHU-STUDY/Server/wiki/Modify-User-Info)
-- [x] [logout ](https://github.com/SKHU-STUDY/Server/wiki/Logout)
+- [회원가입](https://github.com/SKHU-STUDY/Server/wiki/Register)
+- [로그인](https://github.com/SKHU-STUDY/Server/wiki/Login)
+- [비밀번호 변경](https://github.com/SKHU-STUDY/Server/wiki/change-Password)
+- [내 정보 받아오기](https://github.com/SKHU-STUDY/Server/wiki/Get-User-Info)
+- [유저 정보 입력](https://github.com/SKHU-STUDY/Server/wiki/Modify-User-Info)
+- [로그아웃](https://github.com/SKHU-STUDY/Server/wiki/Logout)
+
 ### Category
 
-- [x] [getCategory](https://github.com/SKHU-STUDY/Server/wiki/Get-Category)
+- [카테고리 목록 받아오기](https://github.com/SKHU-STUDY/Server/wiki/Get-Category)
 
 ### Email
 
-- [x] [emailSend](https://github.com/SKHU-STUDY/Server/wiki/emailSend)
+- [이메일 보내기](https://github.com/SKHU-STUDY/Server/wiki/emailSend)
 
 ### Study
 
-- [x] [create](https://github.com/SKHU-STUDY/Server/wiki/스터디-만들기)
-- [x] [getstudy](https://github.com/SKHU-STUDY/Server/wiki/스터디-목록-받아오기)
-- [x] [getcategory](https://github.com/SKHU-STUDY/Server/wiki/카테고리-별-스터디-목록)
-- [x] [getstudyinfo](https://github.com/SKHU-STUDY/Server/wiki/스터디-정보)
-- [x] [updatechief](https://github.com/SKHU-STUDY/Server/wiki/updatechief)
-- [x] [updatestudy](https://github.com/SKHU-STUDY/Server/wiki/updatestudy)
-- [x] [updatestudy](https://github.com/SKHU-STUDY/Server/wiki/search)
+- [스터디 생성](https://github.com/SKHU-STUDY/Server/wiki/스터디-만들기)
+- [스터디 전체 받아오기](https://github.com/SKHU-STUDY/Server/wiki/스터디-목록-받아오기)
+- [스터디 카테고리별 목록 받아오기](https://github.com/SKHU-STUDY/Server/wiki/카테고리-별-스터디-목록)
+- [스터디 하나 받아오기](https://github.com/SKHU-STUDY/Server/wiki/스터디-정보)
+- [스터디 장 업데이트](https://github.com/SKHU-STUDY/Server/wiki/updatechief)
+- [스터디 업데이트](https://github.com/SKHU-STUDY/Server/wiki/updatestudy)
+- [검색](https://github.com/SKHU-STUDY/Server/wiki/search)
 
 ### Chapter
 
-- [x] [create](https://github.com/SKHU-STUDY/Server/wiki/챕터-생성)
-- [x] [chapterlist](https://github.com/SKHU-STUDY/Server/wiki/챕터-리스트-받기)
-- [x] [getchapter](https://github.com/SKHU-STUDY/Server/wiki/챕터-받아오기)
+- [챕터 생성](https://github.com/SKHU-STUDY/Server/wiki/챕터-생성)
+- [챕터 목록 받아오기](https://github.com/SKHU-STUDY/Server/wiki/챕터-리스트-받기)
+- [챕터 하나 받아오기](https://github.com/SKHU-STUDY/Server/wiki/챕터-받아오기)
