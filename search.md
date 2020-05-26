@@ -5,10 +5,11 @@ GET /study/search
 ```
 
 ### Param
+
 |Field|변수타입|목적|
+|----|----|----|
 |token|String|토큰값|
 |name|String|검색어|
-|----|----|----|
 
 ### Response
 
