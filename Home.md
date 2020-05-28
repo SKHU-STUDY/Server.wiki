@@ -6,6 +6,7 @@
 - [로그인](https://github.com/SKHU-STUDY/Server/wiki/Login)
 - [비밀번호 변경](https://github.com/SKHU-STUDY/Server/wiki/change-Password)
 - [내 정보 받아오기](https://github.com/SKHU-STUDY/Server/wiki/Get-User-Info)
+- [다른 사용자 정보 받아오기](https://github.com/SKHU-STUDY/Server/wiki/사용자-정보)
 - [유저 정보 입력](https://github.com/SKHU-STUDY/Server/wiki/Modify-User-Info)
 - [로그아웃](https://github.com/SKHU-STUDY/Server/wiki/Logout)
 
