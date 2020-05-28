@@ -27,7 +27,7 @@
 - [스터디 업데이트](https://github.com/SKHU-STUDY/Server/wiki/updatestudy)
 - [검색](https://github.com/SKHU-STUDY/Server/wiki/search)
 - [삭제](https://github.com/SKHU-STUDY/Server/wiki/study-delete)
-
+- [신고](https://github.com/SKHU-STUDY/Server/wiki/스터디-신고)
 
 ### Chapter
 
