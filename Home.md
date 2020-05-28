@@ -12,6 +12,7 @@
 ### Category
 
 - [카테고리 목록 받아오기](https://github.com/SKHU-STUDY/Server/wiki/Get-Category)
+- [추가](https://github.com/SKHU-STUDY/Server/wiki/카테고리-추가)
 
 ### Email
 
