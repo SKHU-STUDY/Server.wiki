@@ -28,6 +28,8 @@
 - [검색](https://github.com/SKHU-STUDY/Server/wiki/search)
 - [삭제](https://github.com/SKHU-STUDY/Server/wiki/study-delete)
 - [신고](https://github.com/SKHU-STUDY/Server/wiki/스터디-신고)
+- [좋아요](https://github.com/SKHU-STUDY/Server/wiki/스터디-좋아요)
+- [신고](https://github.com/SKHU-STUDY/Server/wiki/스터디-좋아요-취소)
 
 ### Chapter
 
