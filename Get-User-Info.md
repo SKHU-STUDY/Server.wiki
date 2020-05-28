@@ -18,12 +18,24 @@ GET /users/getUserInfo
     "status": 200,
     "message": "요청이 성공했습니다.",
     "data": {
-        "userID": "8BAF606E-2E65-4419-A765-C31D479EC908",
+        "userID": "E6D78EA4-08A7-4C9C-9322-77687A780947",
         "location": "용산구",
-        "content": "123",
+        "content": "자기소개",
         "id": 1,
         "age": 25,
-        "image": "이미지 링크",
+        "image": "image.jpg",
+        "like": [
+            {
+                "studyID": 2,
+                "studyName": "스위프트 스터디",
+                "studyCategory": "IT"
+            },
+            {
+                "studyID": 2,
+                "studyName": "스위프트 스터디",
+                "studyCategory": "IT"
+            }
+        ],
         "sex": 0,
         "nickName": "닉네임",
         "userCategory": [
