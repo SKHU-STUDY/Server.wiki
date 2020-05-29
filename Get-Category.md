@@ -11,37 +11,51 @@ GET /getCategory
 
 ```json
 {
+    "status": 200,
     "message": "요청이 성공했습니다.",
     "data": [
         {
-            "name": "Swift",
-            "id": 1
-        },
-        {
-            "name": "토익",
-            "id": 2
-        },
-        {
-            "name": "토플",
-            "id": 3
-        },
-        {
-            "name": "JLPT",
-            "id": 4
-        },
-        {
+            "startColor": "#ff9a9e",
             "name": "IT",
-            "id": 5
+            "id": 1,
+            "endColor": "#fad0c4"
         },
         {
-            "name": "운동",
-            "id": 6
+            "startColor": "#ff9a9e",
+            "name": "Swift",
+            "id": 2,
+            "endColor": "#fad0c4"
         },
         {
-            "name": "헬스",
-            "id": 7
+            "endColor": "#fad0c4",
+            "name": "Golang",
+            "id": 3,
+            "startColor": "#ff9a9e"
+        },
+        {
+            "startColor": "#ff9a9e",
+            "name": "Java",
+            "id": 4,
+            "endColor": "#fad0c4"
+        },
+        {
+            "endColor": "#fad0c4",
+            "name": "Kotlin",
+            "id": 5,
+            "startColor": "#ff9a9e"
+        },
+        {
+            "startColor": "#ff9a9e",
+            "name": "Cobol",
+            "id": 6,
+            "endColor": "#fad0c4"
+        },
+        {
+            "startColor": "#ff9a9e",
+            "name": "JavaScript",
+            "id": 7,
+            "endColor": "#fad0c4"
         }
-    ],
-    "status": 200
+    ]
 }
 ```
