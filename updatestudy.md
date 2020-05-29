@@ -18,6 +18,9 @@ POST /study/updatestudy
     "userLimit": 10,
     "isFine": true,
     "isEnd": false,
+    "isDate": false,
+    "startDate": "2019.09.06",
+    "endDate": "2020.09.06",
     "studyUser": [
         {
             "id": 1,
