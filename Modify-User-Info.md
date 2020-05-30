@@ -27,7 +27,7 @@ POST /users/updateInfo
 
 > Success : 200
 
-```
+```json
 {
     "status": 200,
     "message": "요청이 성공했습니다.",
