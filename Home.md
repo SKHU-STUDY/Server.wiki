@@ -33,6 +33,8 @@
 - [신고](https://github.com/SKHU-STUDY/Server/wiki/스터디-신고)
 - [좋아요](https://github.com/SKHU-STUDY/Server/wiki/스터디-좋아요)
 - [좋아요 취소](https://github.com/SKHU-STUDY/Server/wiki/스터디-좋아요-취소)
+- [스터디 신청](https://github.com/SKHU-STUDY/Server/wiki/addwantuser)
+- [스터디 신청 허가](https://github.com/SKHU-STUDY/Server/wiki/addstudyuser)
 
 ### Chapter
 
