@@ -9,6 +9,7 @@
 - [다른 사용자 정보 받아오기](https://github.com/SKHU-STUDY/Server/wiki/사용자-정보)
 - [유저 정보 입력](https://github.com/SKHU-STUDY/Server/wiki/Modify-User-Info)
 - [로그아웃](https://github.com/SKHU-STUDY/Server/wiki/Logout)
+- [사용자 스터디 확인](https://github.com/SKHU-STUDY/Server/wiki/사용자-진행중-스터디,-끝난-스터디-불러오기)
 
 ### Category
 
