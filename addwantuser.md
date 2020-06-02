@@ -1,7 +1,7 @@
 > Content-type : application/json
 
 ```http
-POST study/addwantuser
+POST /study/addwantuser
 ```
 
 ### Request
