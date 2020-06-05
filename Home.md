@@ -35,9 +35,11 @@
 - [좋아요 취소](https://github.com/SKHU-STUDY/Server/wiki/스터디-좋아요-취소)
 - [스터디 신청](https://github.com/SKHU-STUDY/Server/wiki/addwantuser)
 - [스터디 신청 허가](https://github.com/SKHU-STUDY/Server/wiki/addstudyuser)
+- [스터디 종료](https://github.com/SKHU-STUDY/Server/wiki/스터디-종료)
 
 ### Chapter
 
 - [챕터 생성](https://github.com/SKHU-STUDY/Server/wiki/챕터-생성) | iOS
 - [챕터 목록 받아오기](https://github.com/SKHU-STUDY/Server/wiki/챕터-리스트-받기) | iOS
 - [챕터 하나 받아오기](https://github.com/SKHU-STUDY/Server/wiki/챕터-받아오기) | iOS
+- [챕터 수정](https://github.com/SKHU-STUDY/Server/wiki/챕터-수정)
