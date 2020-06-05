@@ -2,7 +2,7 @@
 
 ### User
 
-- [회원가입](https://github.com/SKHU-STUDY/Server/wiki/Register)
+- [회원가입](https://github.com/SKHU-STUDY/Server/wiki/Register) | iOS
 - [로그인](https://github.com/SKHU-STUDY/Server/wiki/Login)
 - [비밀번호 변경](https://github.com/SKHU-STUDY/Server/wiki/change-Password)
 - [내 정보 받아오기](https://github.com/SKHU-STUDY/Server/wiki/Get-User-Info)
