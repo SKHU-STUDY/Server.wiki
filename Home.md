@@ -43,3 +43,4 @@
 - [챕터 목록 받아오기](https://github.com/SKHU-STUDY/Server/wiki/챕터-리스트-받기) | iOS
 - [챕터 하나 받아오기](https://github.com/SKHU-STUDY/Server/wiki/챕터-받아오기) | iOS
 - [챕터 수정](https://github.com/SKHU-STUDY/Server/wiki/챕터-수정)
+- [챕터 삭제](https://github.com/SKHU-STUDY/Server/wiki/챕터-삭제)
