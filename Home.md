@@ -46,3 +46,4 @@
 - [챕터 수정](https://github.com/SKHU-STUDY/Server/wiki/챕터-수정)
 - [챕터 삭제](https://github.com/SKHU-STUDY/Server/wiki/챕터-삭제)
 - [출석, 지각, 과제체크](https://github.com/SKHU-STUDY/Server/wiki/출석,-지각,-과제-체크)
+- [벌금(https://github.com/SKHU-STUDY/Server/wiki/챕터-벌금)
