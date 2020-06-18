@@ -22,7 +22,7 @@
 
 ### Study
 
-- [스터디 생성](https://github.com/SKHU-STUDY/Server/wiki/스터디-만들기)
+- [스터디 생성](https://github.com/SKHU-STUDY/Server/wiki/스터디-만들기) | iOS
 - [스터디 전체 받아오기](https://github.com/SKHU-STUDY/Server/wiki/스터디-목록-받아오기) | iOS
 - [스터디 카테고리별 목록 받아오기](https://github.com/SKHU-STUDY/Server/wiki/카테고리-별-스터디-목록)
 - [스터디 하나 받아오기](https://github.com/SKHU-STUDY/Server/wiki/스터디-정보) | iOS
@@ -34,7 +34,7 @@
 - [좋아요](https://github.com/SKHU-STUDY/Server/wiki/스터디-좋아요)
 - [좋아요 취소](https://github.com/SKHU-STUDY/Server/wiki/스터디-좋아요-취소)
 - [스터디 신청](https://github.com/SKHU-STUDY/Server/wiki/addwantuser)
-- [스터디 신청 허가](https://github.com/SKHU-STUDY/Server/wiki/addstudyuser)
+- [스터디 신청 허가](https://github.com/SKHU-STUDY/Server/wiki/addstudyuser) | iOS
 - [스터디 종료](https://github.com/SKHU-STUDY/Server/wiki/스터디-종료)
 
 ### Chapter
