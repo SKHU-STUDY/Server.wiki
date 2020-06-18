@@ -36,6 +36,7 @@
 - [스터디 신청](https://github.com/SKHU-STUDY/Server/wiki/addwantuser)
 - [스터디 신청 허가](https://github.com/SKHU-STUDY/Server/wiki/addstudyuser) | iOS
 - [스터디 종료](https://github.com/SKHU-STUDY/Server/wiki/스터디-종료)
+- [스터디 벌금 현황](https://github.com/SKHU-STUDY/Server/wiki/벌금)
 
 ### Chapter
 
